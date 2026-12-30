@@ -1,0 +1,23 @@
+# Model weights, logits and generated files
+*.bin
+*.pt
+*.pth
+*.safetensors
+*.o
+*.so
+*.elf
+*.dump
+*.vxbin
+*.xclbin
+*.log
+*.bak
+*.pyc
+__pycache__/
+.venv/
+.env
+build/
+**/test_matmul
+**/test_int32
+**/test_fp32_perf
+/run_cpu
+/run_vortex
